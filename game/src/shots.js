@@ -28,7 +28,7 @@ function posedMatch() {
   ];
   state.myHand = ['caramel-pork', 'pickle-storm', 'extra-chili', 'lime-squid', 'second-helping'].map(cardById);
   state.rivalHand = ['vinegar-ribs', 'honey-tofu', 'umami-broth', 'tamarind-eggs', 'rain-cover'].map(cardById);
-  state.revealed = new Set([0, 1, 2]); // rival plan readable: three face-up cards
+  state.revealed = new Set([0]); // one scouted rival card face-up
   state.chiliBonus = 2; // Extra Chili trick visibly in effect on the spicy counter
   return state;
 }
