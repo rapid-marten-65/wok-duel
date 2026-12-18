@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wok Duel — Midnight Market</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="stage" aria-label="Wok Duel card game">
+  <div id="awning" aria-hidden="true"></div>
+  <div id="lights" aria-hidden="true"></div>
+  <header id="topbar"></header>
+  <section id="rival-hand" aria-label="Opponent hand"></section>
+  <section id="counters" aria-label="Three market counters"></section>
+  <section id="player-zone">
+    <div id="player-info"></div>
+    <div id="hand" aria-label="Your hand"></div>
+    <div id="actions"></div>
+  </section>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="overlay"></div>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
